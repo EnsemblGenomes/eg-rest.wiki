@@ -3,7 +3,7 @@
 
 Since Ensembl Genomes has different content and use-cases to Ensembl, particularly when dealing with over 15,000 bacterial genomes, the Ensembl Genomes REST server provides some additional endpoints, which are available as plugins in this repository.
 
-# End points
+# Endpoints
 ## Ensembl Genomes version
 To find the current Ensembl Genomes version, you can use [info/eg_version](http://rest.ensemblgenomes.org/documentation/info/eg_version)
 
@@ -18,5 +18,10 @@ To make life easier when dealing with thousands of genomes from across the taxon
 * [GET info/genomes/taxonomy](http://rest.ensemblgenomes.org/documentation/info/info_genomes_taxonomy) - Find information about all genomes beneath a given node of the taxonomy (includes Ensembl and Ensembl Genomes)
 
 ## Bacterial genome retrieval
+To support the retrieval of complete gene model and annotation sets for small genomes such as bacteria, an additional endpoint has been added which can be configured to retrieve gene models to different depths, with and without cross-references. For more information, visit [GET lookup/genome/:name](http://rest.ensemblgenomes.org/documentation/info/lookup_genome).
 
-## Bacterial family endpoints
+## Bacterial family data
+The majority of bacterial genomes are not used for building Ensembl Compara gene trees, but instead are grouped into families based on HAMAP or Panther annotation. To retrieve these families, the following endpoints are provided:
+* [GET family/id/:id](http://rest.ensemblgenomes.org/documentation/info/family) - Retrieves gene family information by family ID
+* [GET family/member/id/:id](http://rest.ensemblgenomes.org/documentation/info/family_member_id) - Retrieves gene families to which a gene belongs
+* [GET family/member/symbol/:species/:symbol](http://rest.ensemblgenomes.org/documentation/info/family_member_symbol) - Retrieves gene families to which a gene belongs
