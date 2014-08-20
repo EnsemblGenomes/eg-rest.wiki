@@ -1,7 +1,7 @@
 # Overview
 [Ensembl Genomes](http://ensemblgenomes.org/) provides a fully featured [REST server](http://rest.ensemblgenomes.org) based on the [codebase](http://github.com/Ensembl/ensembl-rest) provided by our sister project [Ensembl](http://ensembl.org).
 
-Since Ensembl Genomes has different content and use-cases to Ensembl, particularly when dealing with over 15,000 bacterial genomes, the Ensembl Genomes REST server provides some additional endpoints, which are available as plugins in this repository.
+Since Ensembl Genomes has different content and use-cases to Ensembl, particularly when dealing with over 15,000 bacterial genomes, the Ensembl Genomes REST server provides some additional endpoints, which are available as plugins in this repository and described below.
 
 # Endpoints
 ## Ensembl Genomes version
